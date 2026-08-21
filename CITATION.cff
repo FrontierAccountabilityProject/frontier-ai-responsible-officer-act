@@ -19,11 +19,25 @@ type: software
 version: "0.1"
 date-released: "2026-08-21"
 authors:
-  - name: "Frontier Accountability Project"
-    website: "https://github.com/FrontierAccountabilityProject"
-repository-code: "https://github.com/FrontierAccountabilityProject/frontier-ai-responsible-officer-act"
-url: "https://github.com/FrontierAccountabilityProject/frontier-ai-responsible-officer-act"
+  - name: "Frontier AI Accountability Project"
+    website: "https://github.com/FrontierAIAccountabilityProject"
+repository-code: "https://github.com/FrontierAIAccountabilityProject/frontier-ai-responsible-officer-act"
+url: "https://github.com/FrontierAIAccountabilityProject/frontier-ai-responsible-officer-act"
 license: CC0-1.0
+identifiers:
+  - type: url
+    value: "https://github.com/FrontierAIAccountabilityProject/frontier-ai-responsible-officer-act/releases/tag/v0.1"
+    description: "Version-specific GitHub release for research draft 0.1."
+preferred-citation:
+  type: report
+  title: "Frontier Artificial Intelligence Responsible Officer Act"
+  version: "0.1"
+  year: 2026
+  authors:
+    - name: "Frontier AI Accountability Project"
+  institution:
+    name: "Frontier AI Accountability Project"
+  url: "https://github.com/FrontierAIAccountabilityProject/frontier-ai-responsible-officer-act/releases/tag/v0.1"
 keywords:
   - model legislation
   - frontier artificial intelligence

@@ -9,7 +9,7 @@ SEC. 0 through SEC. 13 was not changed.
 
 The historical source repository is:
 
-<https://github.com/llmaolaw/model-act>
+<https://github.com/FrontierAIAccountabilityProject/model-act>
 
 Its archived concept DOI is:
 

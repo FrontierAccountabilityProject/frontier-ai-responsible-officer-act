@@ -79,6 +79,7 @@ and meet the stated documentation, monitoring, and reporting conditions.
 | [`OPEN_ITEMS.md`](./OPEN_ITEMS.md) | Known choices and unresolved questions |
 | [`SOURCE_AND_PROVENANCE.md`](./SOURCE_AND_PROVENANCE.md) | Derivation, source record, and integrity information |
 | [`CITATION.cff`](./CITATION.cff) | Machine-readable citation metadata |
+| [`CITATION.md`](./CITATION.md) | Human-readable citation and relationship to the historical source DOI |
 | [`SHA256SUMS.txt`](./SHA256SUMS.txt) | Integrity hashes for the publication files |
 | [`LICENSE`](./LICENSE) | CC0 1.0 public-domain dedication |
 
